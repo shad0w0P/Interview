@@ -51,3 +51,4 @@ The Live Polling Application is a real-time polling system designed for classroo
    - Answer active polls and view real-time results after submission or when the timer expires.
 
 ## Contact
+atulpandeyy7@gmail.com
